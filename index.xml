@@ -55,7 +55,7 @@
 &lt;h2>Current PhD students&lt;/h2>
 &lt;ul class="student-list">
 &lt;li>
-&lt;p class="student-name">&lt;strong>Pako Maxence Tekou&lt;/strong>&lt;span class="student-since">Since October 2026&lt;/span>&lt;/p>
+&lt;p class="student-name">&lt;strong>&lt;a href="https://maxencelebaron.github.io/" target="_blank" rel="noopener">Pako Maxence Tekou&lt;/a>&lt;/strong>&lt;span class="student-since">Since October 2026&lt;/span>&lt;/p>
 &lt;p class="student-topic">Theory of policy gradient methods.&lt;/p>
 &lt;p class="student-meta">Co-supervised with &lt;a href="https://team.inria.fr/polaris/members/bruno-gaujal/" target="_blank" rel="noopener">Bruno Gaujal&lt;/a>.&lt;/p>
 &lt;/li>
