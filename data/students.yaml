@@ -1,6 +1,7 @@
 # Shared by the homepage and the Students page.
 phd:
   - name: Pako Maxence Tekou
+    url: https://maxencelebaron.github.io/
     since: October 2026
     topic: Theory of policy gradient methods
     cosupervisor: Bruno Gaujal
